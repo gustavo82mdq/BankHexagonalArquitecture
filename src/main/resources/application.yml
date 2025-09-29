@@ -1,0 +1,13 @@
+spring:
+    application:
+        name: BankHexagonalArchitecture
+    datasource:
+      url: jdbc:postgresql://localhost:5432/bank-db
+      username: root
+      password: root
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
